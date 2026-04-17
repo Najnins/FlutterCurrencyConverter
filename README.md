@@ -1,6 +1,52 @@
-# currency_converter_app
+# Currency Converter App (USD ↔ CAD)
+     A new Flutter project.
 
-A new Flutter project.
+## Overview
+This is a simple Flutter application that converts currency between **USD and CAD** using a fixed exchange rate.
+
+## Objective
+- Build a 2-screen Flutter app
+- Practice `TextEditingController`, `setState`, and `Navigator`
+- Implement real-time currency conversion
+
+## Features
+
+### Screen 1: Input Screen
+- Enter amount in **USD** or **CAD**
+- Automatic conversion between both fields
+- Input validation (numeric only)
+- Button to navigate to summary screen
+
+### Screen 2: Summary Screen
+- Displays converted values
+- Shows exchange rate used
+- Button to go back
+
+## Exchange Rate
+## Overview
+This is a simple Flutter application that converts currency between **USD and CAD** using a fixed exchange rate.
+
+## Objective
+- Build a 2-screen Flutter app
+- Practice `TextEditingController`, `setState`, and `Navigator`
+- Implement real-time currency conversion
+
+## Features
+
+### Screen 1: Input Screen
+- Enter amount in **USD** or **CAD**
+- Automatic conversion between both fields
+- Input validation (numeric only)
+- Button to navigate to summary screen
+
+### Screen 2: Summary Screen
+- Displays converted values
+- Shows exchange rate used
+- Button to go back
+
+## Exchange Rate
+ 1 USD = 1.35 CAD
+
 
 ## Getting Started
 
